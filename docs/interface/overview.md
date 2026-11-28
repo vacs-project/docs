@@ -256,7 +256,9 @@ In the mixed view the direct access keys are slightly narrower than usual, so mo
 
 ### Hidden content
 
-When a page has more content than fits, a small gray tab with an arrow and a soft shadow appears at the edge where the rest is hidden. This applies to the radio page, to the direct access page and to the client page you see without a profile, and the tab disappears once you have scrolled to the end. If a direct access page has more key columns than fit, it scrolls sideways, and you can use the mouse wheel for that without holding Shift.
+The radio page, the direct access page and the client page you see without a profile have no scrollbar. When one of them has more content than fits, a small gray tab with an arrow appears at each edge where the rest is hidden. The tab disappears once you have scrolled to the end in that direction.
+
+Click or tap a tab to scroll one row or column toward it. If a page has more columns than fit but all of its rows are visible, the mouse wheel scrolls it sideways, without holding Shift. If the page also has hidden content above or below, the mouse wheel scrolls up and down as usual.
 
 <img src="/img/interface/hidden_content.png" alt="The radio page with a tab at its top edge and the direct access page with a tab at its right edge" className="screenshot" style={{ width: "80%" }} />
 
