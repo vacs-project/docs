@@ -40,6 +40,15 @@ The optional **Speaker** device allows you to route ringtone/chime sounds and UI
 If no speaker device is selected, all sounds will play through the headset output.
 :::
 
+### When a Selected Device Does Not Work
+
+Sometimes a device shows up in the list but cannot be used, for example a Bluetooth headset that is connected but not ready. vacs then uses another device instead, so it still starts and keeps working:
+
+- **Headset** and **Microphone**: vacs tries your system's default device first, then any other working device, and shows a message telling you it fell back.
+- **Speaker**: vacs turns the speaker device off and plays its sounds through the headset instead, until you select a speaker device again or restart vacs.
+
+Your selection is kept. The next time you start vacs with the device working again, it is used as before. If vacs keeps falling back, reconnect the device or select another one here.
+
 ---
 
 ## Volume Controls
