@@ -44,5 +44,8 @@ Although the Cyber Resilience Act does not apply to vacs, we follow many of the 
 - **Signed releases.** Client releases and server images are signed with [cosign](https://github.com/sigstore/cosign), and client updates are verified by the built-in updater before they are installed. RPM packages are additionally signed with a GPG key.
 - **Build provenance and SBOMs.** Release artifacts carry GitHub build attestations (SLSA provenance) and a software bill of materials (SBOM) in SPDX format.
 - **Dependency checks.** Rust dependencies are checked for known vulnerabilities and license compliance in CI.
+- **OpenSSF Best Practices.** We assess the project against the [OpenSSF Best Practices](https://www.bestpractices.dev/projects/17487) criteria for open-source security and maintenance. The badge below shows the current status of that self-assessment.
+
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17487/badge)](https://www.bestpractices.dev/projects/17487)
 
 See [verifying releases](https://github.com/vacs-project/vacs/blob/main/docs/release-verification.md) for how to check signatures and attestations yourself.
