@@ -199,6 +199,8 @@ max_clips = 30
 You only need this if you run your own vacs server or were asked to test against one. Controllers connected to a different server cannot call anyone on the official one, and vice versa.
 :::
 
+To run a server yourself, see [Self-Hosting the Server](/advanced/self-hosting).
+
 The server vacs connects to is set in `config.toml`. Both addresses must point to the same server:
 
 ```toml
