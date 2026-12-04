@@ -35,3 +35,7 @@ If something isn't working as expected or you have any questions, the best place
 - The [Troubleshooting](./troubleshooting/index.md) section of this documentation, which covers common issues and their solutions.
 - The [vacs Discord server](https://discord.gg/yu2nyCKU3R) for real-time help from the community and developers.
 - The [GitHub issue tracker](https://github.com/vacs-project/vacs/issues) for reporting bugs or requesting features.
+
+## Contributing
+
+vacs is open source and contributions are welcome. See [CONTRIBUTING](https://github.com/vacs-project/vacs/blob/main/CONTRIBUTING.md) for how to report bugs, propose changes and submit code, and the [source code](https://github.com/vacs-project/vacs) for the project itself.
