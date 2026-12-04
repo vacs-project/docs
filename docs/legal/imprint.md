@@ -17,6 +17,8 @@ on behalf of the vacs project [core maintainers](https://github.com/vacs-project
 **Website:** [vacs.network](https://vacs.network)  
 **GitHub:** [github.com/vacs-project/vacs](https://github.com/vacs-project/vacs)
 
+This address is also the contact point for authorities and users. We accept messages in English and German.
+
 ## Disclosure Under Austrian Media Act
 
 The vacs.network website and its subdomains (including docs.vacs.network) are operated as a **small website** (_kleine Website_) within the meaning of Section 25(5) MedienG. They serve exclusively as the project page and documentation for the free, open-source vacs software project. No editorial or journalistic content in the sense of the Media Act is published, and no revenue is generated.
@@ -42,8 +44,4 @@ vacs is a **personal, non-commercial open-source project**. There is no legal en
 
 ## Applicable Law
 
-Austrian law applies. For privacy-related matters, see our [Privacy & Data Handling Policy](./privacy-policy.md). For warranty and liability disclaimers, see the [Disclaimer & Terms of Use](./disclaimer.md).
-
-## Dispute Resolution
-
-We are neither obligated nor willing to participate in dispute resolution proceedings before a consumer arbitration board pursuant to the Austrian Alternative Dispute Resolution Act (_Alternative-Streitbeilegung-Gesetz_, AStG).
+Austrian law applies. For privacy-related matters, see our [Privacy & Data Handling Policy](./privacy-policy.md). For warranty and liability disclaimers, see the [Disclaimer & Terms of Use](./disclaimer.md). For which EU and Austrian rules for software and online services apply to vacs, see [Regulatory Status & Security](./regulatory-status.md).
