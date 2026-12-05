@@ -36,6 +36,9 @@ jobs:
       - name: Build docs
         run: npm run build
 
+      - name: Check inline scripts against the CSP
+        run: node scripts/check-inline-scripts.mjs build
+
   zizmor:
     runs-on: ubuntu-latest
     timeout-minutes: 10

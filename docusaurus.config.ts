@@ -16,6 +16,7 @@ const config: Config = {
 
     url: "https://docs.vacs.network",
     baseUrl: "/",
+    baseUrlIssueBanner: false,
 
     organizationName: "vacs-project",
     projectName: "vacs-project.github.io",
