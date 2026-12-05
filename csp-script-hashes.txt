@@ -1,0 +1,4 @@
+# SHA-256 hashes of the inline scripts the docs may contain. The CSP of docs.vacs.network
+# allows exactly these: ansible/inventory/group_vars/prod/nginx.yml in vacs-infra.
+# A new hash goes into vacs-infra and is deployed first, then here.
+kUsZqOGy8PmU0ZRGo4khvF2DKGjufM4b0zlfyQQ5FHg=

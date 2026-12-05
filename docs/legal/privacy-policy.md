@@ -6,7 +6,7 @@ title: Privacy & Data Handling Policy
 # Privacy & Data Handling Policy
 
 **Effective date:** March 15, 2026  
-**Last updated:** October 27, 2026
+**Last updated:** December 5, 2026
 
 ## 1. Introduction and Scope
 
@@ -236,23 +236,15 @@ VATSIM is an independent third party. Their processing of your data is governed 
 
 ### 7.2 Hetzner (Server Hosting)
 
-The Official Servers and the TURN server are hosted in **Hetzner** data centers located in **Nuremberg, Germany**. Hetzner acts as a data processor. Hetzner's data processing is governed by:
+The Official Servers, the TURN server and the websites at [vacs.network](https://vacs.network) and [docs.vacs.network](https://docs.vacs.network) are hosted in **Hetzner** data centers located in **Nuremberg, Germany**. Hetzner acts as a data processor. Hetzner's data processing is governed by:
 
 - [Hetzner Data Privacy Policy](https://www.hetzner.com/legal/privacy-policy/)
-
-### 7.3 GitHub Pages (Documentation Hosting)
-
-The documentation website at [docs.vacs.network](https://docs.vacs.network) is hosted on **GitHub Pages**, a static site hosting service provided by GitHub, Inc. (a subsidiary of Microsoft Corporation). When you visit the documentation website, GitHub may process your **IP address** and standard HTTP request metadata (such as your browser's user agent string) as part of serving the pages.
-
-We do not have access to any visitor data collected by GitHub Pages. GitHub's data processing is governed by:
-
-- [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 ---
 
 ## 8. International Data Transfers
 
-The Official Servers and the TURN server are located in **Nuremberg, Germany** (European Union), all operated on Hetzner infrastructure. For users within the European Economic Area (EEA), your data remains within the EU during all server-side processing, including any TURN relay sessions.
+The Official Servers, the TURN server and the websites are located in **Nuremberg, Germany** (European Union), all operated on Hetzner infrastructure. For users within the European Economic Area (EEA), your data remains within the EU during all server-side processing, including any TURN relay sessions.
 
 ### 8.1 WebRTC Peer-to-Peer
 
@@ -267,10 +259,6 @@ As the vacs project cannot control where individual users are located, we cannot
 ### 8.2 VATSIM
 
 When you authenticate via VATSIM Connect, you interact directly with VATSIM's servers, which may be located outside the EEA. This interaction is governed by VATSIM's own privacy policy and is not a data transfer initiated by vacs.
-
-### 8.3 GitHub Pages
-
-GitHub, Inc. is headquartered in the United States. When you visit [docs.vacs.network](https://docs.vacs.network), your request may be served from GitHub's global infrastructure, which may include servers outside the EEA. GitHub is bound by the **Data Privacy Framework (DPF)** and other mechanisms as described in their privacy statement to provide appropriate safeguards for international data transfers.
 
 ---
 
