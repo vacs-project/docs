@@ -18,9 +18,6 @@ const config: Config = {
     baseUrl: "/",
     baseUrlIssueBanner: false,
 
-    organizationName: "vacs-project",
-    projectName: "vacs-project.github.io",
-
     onBrokenLinks: "throw",
 
     i18n: {
@@ -36,7 +33,7 @@ const config: Config = {
                     sidebarPath: "./sidebars.ts",
                     routeBasePath: "/",
                     editUrl:
-                        "https://github.com/vacs-project/vacs-project.github.io/tree/main/",
+                        "https://github.com/vacs-project/docs/tree/main/",
                     lastVersion: "current",
                     versions: {
                         current: {
