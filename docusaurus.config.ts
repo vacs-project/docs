@@ -33,7 +33,7 @@ const config: Config = {
                     sidebarPath: "./sidebars.ts",
                     routeBasePath: "/",
                     editUrl:
-                        "https://github.com/vacs-project/vacs-project.github.io/tree/main/",
+                        "https://github.com/vacs-project/docs/tree/main/",
                     lastVersion: "current",
                     versions: {
                         current: {
