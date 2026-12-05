@@ -18,9 +18,6 @@ const config: Config = {
     baseUrl: "/",
     baseUrlIssueBanner: false,
 
-    organizationName: "vacs-project",
-    projectName: "vacs-project.github.io",
-
     onBrokenLinks: "throw",
 
     i18n: {
