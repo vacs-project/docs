@@ -6,13 +6,13 @@ title: Disclaimer & Terms of Use
 # Disclaimer & Terms of Use
 
 **Effective date:** March 15, 2026  
-**Last updated:** May 29, 2026
+**Last updated:** December 8, 2026
 
 ## 1. Nature of the Project
 
 **vacs** (VATSIM ATC Communication System) is a free, open-source software project maintained by a team of volunteer contributors. It is a personal project with no legal entity, commercial backing, or organizational support behind it. vacs is not affiliated with, endorsed by, or officially connected to VATSIM or any other organization.
 
-These terms apply to the vacs desktop application, the official vacs servers (the "Official Servers", production signaling at `vacs.network`, development signaling at `dev.vacs.network`, and STUN/TURN at `stun.vacs.network` and `turn.vacs.network`), the vacs project website at [vacs.network](https://vacs.network) and its subdomains (including [docs.vacs.network](https://docs.vacs.network)).
+These terms apply to the vacs desktop application, the official vacs servers (the "Official Servers", production signaling at `vacs.network`, development signaling at `dev.vacs.network`, STUN/TURN at `stun.vacs.network` and `turn.vacs.network`, and STUN at `stun2.vacs.network`), the vacs project website at [vacs.network](https://vacs.network) and its subdomains (including [docs.vacs.network](https://docs.vacs.network)).
 
 ---
 
