@@ -64,6 +64,7 @@ When you log in to vacs, you authenticate via **VATSIM Connect** (OAuth 2.0). Th
 - **Purpose:** Your CID is required for call routing, session management, and to identify you to other controllers on the network. It is the sole user identifier within vacs.
 - **How it is processed:** Your CID is held in server memory for the duration of your session. It also appears in server log files, together with connection and call events (see [Section 3.5](#35-server-logs)). It is not written to any persistent database.
 - **What we do NOT receive:** We do **not** request or receive your VATSIM password. The OAuth 2.0 flow ensures your credentials are exchanged only with VATSIM's authorization server. The temporary OAuth access token we receive is used exactly once to retrieve your CID, and is then **immediately discarded** - it is not stored, cached, or logged.
+- **TURN credentials:** The temporary credentials the Server issues for the TURN relay contain your CID and an expiry time. The TURN server holds them in memory while a relay session is active and does not log them.
 
 ### 3.2 Session Data
 
@@ -82,6 +83,7 @@ Your **IP address** is processed in the following contexts:
 | Server logs           | Service operation, debugging, abuse prevention    | 14 days, IP shortened (see [3.5](#35-server-logs)) |
 | WebSocket connections | Maintaining your real-time connection             | In-memory only (duration of connection)      |
 | coturn TURN relay     | NAT traversal for WebRTC audio calls              | In-memory only (duration of relay session)   |
+| Web server logs       | Operation and security of the websites and Server | 14 days, IP shortened (see [3.6](#36-web-server-logs)) |
 | STUN servers          | Telling the Client its public address for calls   | Not stored (answered, then discarded)        |
 | WebRTC peer-to-peer   | Direct audio connection between call participants | Not stored (transient, in-flight only)       |
 
@@ -108,7 +110,11 @@ The Server logs operational events so we can investigate problems you report to 
 - **requests to the Server:** the method, path, result and duration of each request, and your CID if you are logged in, but not the request's content or query string, apart from the client version and release channel of an update check
 - a **shortened form of your IP address**, once per connection and once per HTTP request. Only the network part is kept: the first three blocks of an IPv4 address (for example `203.0.113.x`) or the first three groups of an IPv6 address.
 
-Log entries never contain audio, your full IP address, the connection details exchanged between call participants, authentication tokens, or passwords. Server logs are kept for **14 days** and are accessible only to the [core maintainers](https://github.com/vacs-project/vacs#core-maintainers).
+Log entries never contain audio, your full IP address, the connection details exchanged between call participants, authentication tokens, or passwords. Server logs are kept for **14 days** and are accessible only to the [core maintainers](https://github.com/vacs-project/vacs#core-maintainers). The copy on the Server itself is deleted after 3 days; the 14 days apply to our central log store.
+
+### 3.6 Web Server Logs
+
+The web server in front of the Server and the websites ([vacs.network](https://vacs.network), [docs.vacs.network](https://docs.vacs.network)) logs each request: the time, the request line, the result and size of the response, the referring page without its query string, your browser's or Client's user agent, the TLS version, and a **shortened form of your IP address** (the network part only, as in [Section 3.5](#35-server-logs)). We use these logs to keep the websites and the Server running and secure. They are kept for **14 days** and are accessible only to the [core maintainers](https://github.com/vacs-project/vacs#core-maintainers).
 
 ---
 
@@ -123,7 +129,9 @@ Under Article 6(1) GDPR, every processing activity requires a legal basis. The f
 | Session cookie                          | **Contract performance** (Art. 6(1)(b)) | Strictly necessary for session management. Exempt from consent requirements under the ePrivacy Directive (see [Section 9](#9-cookies)).                                                                                                      |
 | Server logs (CID, shortened IP address, connection and call events) | **Legitimate interest** (Art. 6(1)(f))  | Necessary for debugging problems you report, server security, and abuse prevention. Our interest in maintaining a secure and operational service outweighs the minimal intrusion, given that IP addresses are shortened, log entries contain no audio or message content, and the 14-day retention limit. |
 | IP visibility via WebRTC                | **Contract performance** (Art. 6(1)(b)) | Inherent to the peer-to-peer technology that enables low-latency voice communication, which is the core purpose of the service.                                                                                                              |
-| Self-hosted TURN relay                  | **Contract performance** (Art. 6(1)(b)) | Provides fallback connectivity when direct peer-to-peer connections are not possible. The TURN server is operated by the vacs core maintainers on infrastructure we control; no data is shared with any third party as a result of TURN relay usage.       |
+| Self-hosted STUN and TURN servers       | **Contract performance** (Art. 6(1)(b)) | STUN tells the Client its public address so calls can be set up; TURN provides fallback connectivity when direct peer-to-peer connections are not possible. Both are operated by the vacs core maintainers on infrastructure we control; no data is shared with any third party as a result of STUN or TURN usage. |
+| Web server logs (shortened IP address, request details) | **Legitimate interest** (Art. 6(1)(f))  | Necessary to operate and secure the websites and the Server. The IP address is shortened and the logs are deleted after 14 days. |
+| Status page                             | **Legitimate interest** (Art. 6(1)(f))  | Informing users about outages and maintenance. See [Section 7.3](#73-phare-status-page). |
 
 ### 4.1 Legitimate Interest Balancing
 
@@ -145,6 +153,7 @@ We adhere to the principle of **storage limitation** (Article 5(1)(e) GDPR). Per
 | --------------------------------------------------- | ---------------------------------------------------- |
 | Server log files (CIDs, shortened IP addresses, connection and call events) | **14 days**, then automatically purged |
 | Redis session data                                  | **7 days** of inactivity, then automatically expired |
+| Web server logs (shortened IP addresses, request details) | **14 days**, then automatically purged |
 | Audio data (WebRTC peer-to-peer and TURN relay)     | Not stored at all; transient in-flight only          |
 
 We do **not** maintain a persistent user database. There is no long-term storage of user accounts, profiles, or usage history.
@@ -241,6 +250,16 @@ The Official Servers, the TURN server and the websites at [vacs.network](https:/
 
 - [Hetzner Data Privacy Policy](https://www.hetzner.com/legal/privacy-policy/)
 
+### 7.3 Phare (Status Page)
+
+The status page at [status.vacs.network](https://status.vacs.network) and the uptime checks behind it are provided by **Phare** (Lightkeeper OÜ, Estonia), which acts as a data processor. When you open the status page, Phare processes your IP address and request data to deliver it. The status page offers RSS and Atom feeds only; it does not collect email addresses or other subscriber data. Phare's processing is governed by:
+
+- [Phare Data Processing Agreement](https://phare.io/legal/data-processing-agreement)
+
+### 7.4 mailbox.org (Email)
+
+Emails to our addresses, including [privacy@vacs.network](mailto:privacy@vacs.network), are hosted by **mailbox.org** (Heinlein Hosting GmbH, Berlin, Germany), which acts as a data processor.
+
 ---
 
 ## 8. International Data Transfers
@@ -255,7 +274,7 @@ Due to the peer-to-peer nature of WebRTC, audio data and IP addresses are exchan
 - **Transient** - no audio data is stored by vacs at any point
 - **Inherent to the service** - peer-to-peer communication is the core functionality of vacs
 
-As the vacs project cannot control where individual users are located, we cannot guarantee that peer-to-peer audio transfers will remain within any particular jurisdiction. By using vacs, you acknowledge that your audio data and IP address may be transferred to other users in countries outside the EEA that may not offer an equivalent level of data protection.
+As the vacs project cannot control where individual users are located, we cannot guarantee that peer-to-peer audio transfers will remain within any particular jurisdiction. Your audio data and IP address may therefore be transferred to other users in countries outside the EEA that may not offer an equivalent level of data protection. Such a transfer is necessary to provide the call you start or accept (Article 49(1)(b) GDPR).
 
 ### 8.2 VATSIM
 
