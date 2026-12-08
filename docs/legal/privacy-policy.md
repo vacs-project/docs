@@ -6,7 +6,7 @@ title: Privacy & Data Handling Policy
 # Privacy & Data Handling Policy
 
 **Effective date:** March 15, 2026  
-**Last updated:** December 5, 2026
+**Last updated:** December 8, 2026
 
 ## 1. Introduction and Scope
 
@@ -26,7 +26,7 @@ We are committed to transparency and to protecting your privacy. Because vacs is
 This Policy applies to:
 
 - The **vacs desktop application** (the "Client"), available for Windows, macOS, and Linux
-- The **official vacs servers** operated by the [core maintainers](https://github.com/vacs-project/vacs#core-maintainers) (collectively, the "Official Servers"; individually, a "Server"): the production signaling instance at `vacs.network`, the development signaling instance at `dev.vacs.network`, and the STUN/TURN servers at `stun.vacs.network` and `turn.vacs.network`
+- The **official vacs servers** operated by the [core maintainers](https://github.com/vacs-project/vacs#core-maintainers) (collectively, the "Official Servers"; individually, a "Server"): the production signaling instance at `vacs.network`, the development signaling instance at `dev.vacs.network`, the STUN/TURN servers at `stun.vacs.network` and `turn.vacs.network`, and the STUN server at `stun2.vacs.network`
 - The **vacs project website** at [vacs.network](https://vacs.network) and its subdomains, including the documentation at [docs.vacs.network](https://docs.vacs.network)
 
 ### 1.2 What This Policy Does Not Cover
@@ -82,6 +82,7 @@ Your **IP address** is processed in the following contexts:
 | Server logs           | Service operation, debugging, abuse prevention    | 14 days, IP shortened (see [3.5](#35-server-logs)) |
 | WebSocket connections | Maintaining your real-time connection             | In-memory only (duration of connection)      |
 | coturn TURN relay     | NAT traversal for WebRTC audio calls              | In-memory only (duration of relay session)   |
+| STUN servers          | Telling the Client its public address for calls   | Not stored (answered, then discarded)        |
 | WebRTC peer-to-peer   | Direct audio connection between call participants | Not stored (transient, in-flight only)       |
 
 :::warning[Important: IP Visibility in Peer-to-Peer Calls]
