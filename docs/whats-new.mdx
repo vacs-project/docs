@@ -31,6 +31,7 @@ Your FIR can now choose how wide the phone page starts in the mixed view, either
 ### Bug fixes
 
 - **END did not stop radio playback** - Pressing **END** while a recording was replaying, whether started on the Playback page or with **SAY AGAIN**, left it playing. **END** now stops the replay. See [Playback](./interface/playback.md).
+- **Startup failed when the selected audio device could not be started** - A device that is listed but not ready, such as a connected Bluetooth headset, no longer stops vacs from starting. vacs uses another working device and tells you. See [Audio Settings](./settings/audio.mdx#when-a-selected-device-does-not-work).
 
 ### Remote API changes
 
