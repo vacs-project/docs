@@ -58,6 +58,8 @@ The **Radio** button in the bottom control bar stays available in this state as 
 
 To add a station, enter the desired callsign in the text field and hit enter or click the "+" button next to it. Manually adding a frequency is not supported.
 
+With a long list of stations, the text field can move out of view at the top of the page. Scroll up or click the tab at the top edge to reach it, see [Hidden content](./overview.md#hidden-content).
+
 :::info
 This will only add the exact station you entered due to a limitation of the TrackAudio API.
 Adding all child stations automatically is not possible.

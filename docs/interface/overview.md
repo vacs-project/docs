@@ -97,10 +97,12 @@ The direct access page contains all available coordination stations.
 
 Each key represents one station and may appear in different states:
 
-1. Key that does not reference a station (flat disabled key, any label in grey; the key marked here has no label).
+1. Key that does not reference a station (flat disabled key, any label in gray; the key marked here has no label).
 2. Station that is online and callable (raised enabled key with black text).
 3. Key referencing a station not currently online on vacs (flat disabled key with black text).
-4. Station currently controlled by your position (raised enabled key with grey text).
+4. Station currently controlled by your position (raised enabled key with gray text).
+
+Some FIRs also set up [conference keys](../using-vacs/conference-calls.md#conference-keys), which call several stations with one press. They look like a regular station key and light up only while all of their stations are ringing or in the call.
 
 <img
 src="/img/interface/directaccesspage.png"
@@ -159,7 +161,7 @@ The Phone button provides quick navigation back to the main phone interface and 
 
 | Button Behavior | Description |
 |-----------------|-------------|
-| Grey | When no phone call is active, the button remains unchanged (grey). |
+| Gray | When no phone call is active, the button remains unchanged (gray). |
 | Solid green | When a phone call is active, the Phone button lights up continuously in green, matching the call display. |
 
 _On click behavior_
@@ -189,6 +191,7 @@ Clicking the **END** button performs two actions depending on the current interf
 | Active outgoing call | The outgoing call is cancelled. |
 | Active call | The call is terminated. In a conference you leave it, and it ends for everyone only if you are the leader. |
 | Rejected / error call display | The call entry is cleared from the display. |
+| Radio playback running | The replay is stopped, whether it was started on the Playback page or with **SAY AGAIN**. |
 | Inside any menu (e.g. settings page, sub-settings page, mission page, telephone directory) | The interface exits the current menu. |
 | Inside a tabbed profile | The interface navigates one page level upward within the tab structure. |
 | Inside a non-tabbed profile | The interface navigates directly to the top-level page. |
@@ -243,9 +246,21 @@ _The divider_
 
 In the mixed view, the two pages are separated by a divider you can move. It stays invisible until you point at the gap between the pages, where it shows up as a gray bar and the cursor changes to a left-right arrow. Drag it with the mouse or your finger to give the direct access keys more or less room; the radio page takes whatever is left. The keys can be narrowed down to a single column, and the radio page always keeps enough space for one frequency object.
 
-Double-click the divider to put it back to the default width of four key columns. vacs remembers the width you set for each profile separately, including after a restart.
+Double-click the divider to put it back to the default width. vacs remembers the width you set for each profile separately, including after a restart.
 
-In these profiles the direct access keys are slightly narrower than usual, so more of them fit next to the radio page. If a tab still has more key columns than fit, the page scrolls sideways.
+By default the direct access keys get room for four columns. Your FIR can set a different starting width, either as a number of key columns or as a number of frequency columns on the radio page, with the keys taking the rest. Dragging the divider always overrides that, and the double-click returns to the width your FIR chose.
+
+<img src="/img/interface/split_view_columns.png" alt="The mixed view of a profile that sets five key columns for the phone page" className="screenshot" style={{ width: "80%" }} />
+
+In the mixed view the direct access keys are slightly narrower than usual, so more of them fit next to the radio page.
+
+### Hidden content
+
+The radio page, the direct access page and the client page you see without a profile have no scrollbar. When one of them has more content than fits, a small gray tab with an arrow appears at each edge where the rest is hidden. The tab disappears once you have scrolled to the end in that direction.
+
+Click or tap a tab to scroll one row or column toward it. If a page has more columns than fit but all of its rows are visible, the mouse wheel scrolls it sideways, without holding Shift. If the page also has hidden content above or below, the mouse wheel scrolls up and down as usual.
+
+<img src="/img/interface/hidden_content.png" alt="The radio page with a tab at its top edge and the direct access page with a tab at its right edge" className="screenshot" style={{ width: "80%" }} />
 
 ---
 
@@ -277,7 +292,7 @@ In the shown example, the sector **ACC N1 EC** (Caller) calls **APP VB-EC** (Rec
 In the simplest terms, initiating a call in vacs (without choosing a call source yourself, for that, see below) works as follows:
 
 - Click the Station you intend to call.
-- This corresponding button will be displayed in green with a grey border, until the recipient of the call has picked up. The button will then turn green without a grey border.
+- This corresponding button will be displayed in green with a gray border, until the recipient of the call has picked up. The button will then turn green without a gray border.
 - The recipient sees your call source as the caller. If your FIR's dataset defines one for your position, vacs selects it automatically when you connect (see [Use default call sources](../settings/call.md#use-default-call-sources)). Without any call source, a generic identifier of your position is displayed on the recipient's end instead, here LOWW APP.
 
 <img
