@@ -289,7 +289,7 @@ The input level meter is shared between the desktop window and every remote clie
 | Command               | Args | Returns | Description                                                                   |
 | --------------------- | ---- | ------- | ----------------------------------------------------------------------------- |
 | `auth_open_oauth_url` [^desktop-only] | -    | -       | Start the VATSIM OAuth flow. Opens the authorization URL on the desktop host. |
-| `auth_check_session`  | -    | `null`  | Check the current session validity.                                           |
+| `auth_check_session`  | -    | CID or `null` | Check the current session validity. Returns the logged-in CID, or `null` when there is no session. |
 | `auth_logout`         | -    | `null`  | Log out the current user.                                                     |
 
 ### Keybinds
@@ -1553,10 +1553,10 @@ Check whether a valid session already exists:
 
 ```json
 → { "type": "invoke", "id": "3", "cmd": "auth_check_session", "args": {} }
-← { "type": "response", "id": "3", "ok": true, "data": { ... } }
+← { "type": "response", "id": "3", "ok": true, "data": "1234567" }
 ```
 
-If no `auth:authenticated` event follows, the user must authenticate on the desktop host first (`auth_open_oauth_url` is desktop-only). Once the OAuth flow completes on the desktop, the server emits:
+`data` is the logged-in CID. If it is `null`, the user must authenticate on the desktop host first (`auth_open_oauth_url` is desktop-only). Once the OAuth flow completes on the desktop, the server emits:
 
 ```json
 ← { "type": "event", "name": "auth:authenticated", "payload": "1234567" }
