@@ -262,6 +262,8 @@ Some commands are marked as **desktop only**[^desktop-only] and are unavailable 
 | `app_get_cpl_mode`                                  | -                                         | [`CplMode`](#cplmode)                       | Get the coupling mode.                                                           |
 | `app_set_cpl_mode`                                  | `cplMode`: [`CplMode`](#cplmode)          | `null`                                      | Set the coupling mode.                                                           |
 | `app_set_split_profile_width`                       | `profileId`: string, `width`: number?     | `null`                                      | Store the width of the mixed view's phone side for a profile. Omit `width` or send `null` to reset it to the default. |
+| `app_get_scroll_cue_arrows_enabled`                 | -                                         | `boolean`                                   | Get whether the scroll cue arrows are shown.                                     |
+| `app_set_scroll_cue_arrows_enabled`                 | `enabled`: boolean                        | `null`                                      | Show or hide the scroll cue arrows.                                              |
 
 ### Audio
 

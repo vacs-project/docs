@@ -260,6 +260,8 @@ The radio page, the direct access page and the client page you see without a pro
 
 Click or tap a tab to scroll one row or column toward it. If a page has more columns than fit but all of its rows are visible, the mouse wheel scrolls it sideways, without holding Shift. If the page also has hidden content above or below, the mouse wheel scrolls up and down as usual.
 
+If you do not want the tabs, turn off **Show scroll cue arrows** in the [Advanced Settings](../settings/advanced.md#show-scroll-cue-arrows).
+
 <img src="/img/interface/hidden_content.png" alt="The radio page with a tab at its top edge and the direct access page with a tab at its right edge" className="screenshot" style={{ width: "80%" }} />
 
 ---
