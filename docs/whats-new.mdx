@@ -5,6 +5,28 @@ sidebar_label: What's New
 
 # What's New
 
+## v3.2.0
+
+A complete list of changes is available in the [v3.2.0 release notes](https://github.com/vacs-project/vacs/releases/tag/vacs-client-v3.2.0) on our [GitHub repository](https://github.com/vacs-project/vacs).
+
+### Mini mode
+
+Click the call status indicator in the top status bar to shrink vacs into a small window that stays on top and shows your current call and the next waiting one. You choose the layout in the [Advanced Settings](./settings/advanced.md#mini-mode), with the indicator on the left by default. See [Mini mode](./interface/overview.md#mini-mode).
+
+{/* TODO(screenshot): /img/interface/mini_mode.png - same image as on the interface overview page: the mini window in the Indicator left layout, an established call in the first slot and a waiting call in the second. */}
+
+On Linux with Wayland, the mini window does not stay on top, vacs cannot remember its position, and on KDE Plasma it keeps its title bar. See [Wayland](./known-issues-limitations/wayland.md).
+
+### Advanced Settings
+
+The [Advanced Settings](./settings/advanced.md) are now grouped into **Audio & Radio**, **Mini Mode**, **Interface** and **Remote Control**. Your settings are unchanged.
+
+### Remote API changes
+
+- The new `app_get_mini_mode_config` and `app_set_mini_mode_config` commands read and change the mini mode settings, and the `settings` store sync carries them as `miniModeConfig`. Switching mini mode on or off with `app_set_mini_mode_enabled` is desktop only. See [Application](./advanced/remote-api.md#application) and [MiniModeConfig](./advanced/remote-api.md#minimodeconfig).
+
+---
+
 ## v3.1.0
 
 A complete list of changes is available in the [v3.1.0 release notes](https://github.com/vacs-project/vacs/releases/tag/vacs-client-v3.1.0) on our [GitHub repository](https://github.com/vacs-project/vacs).
