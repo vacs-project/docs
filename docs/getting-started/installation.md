@@ -106,7 +106,17 @@ your application menu.
 
 #### RPM package (`.rpm`)
 
-Double-click the file to open it in your desktop's software installer, or install it from a terminal:
+vacs signs its RPM packages. Before the first install, import the signing key once:
+
+```bash
+sudo rpm --import https://raw.githubusercontent.com/vacs-project/vacs/main/docs/rpm-signing-key.pem
+```
+
+Without the key, installing the package still works, but the built-in updater cannot install later
+versions on distributions that refuse unknown signatures, such as Fedora 45 and newer.
+
+Then double-click the file to open it in your desktop's software installer, or install it from a
+terminal:
 
 ```bash
 sudo dnf install ./vacs-<version>-1.x86_64.rpm
