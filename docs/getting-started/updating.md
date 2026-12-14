@@ -66,6 +66,8 @@ packages. Import the key once, then start the update again:
 sudo rpm --import https://raw.githubusercontent.com/vacs-project/vacs/main/docs/rpm-signing-key.pem
 ```
 
+See [Update fails with the RPM package](../troubleshooting/updates.md#update-fails-with-the-rpm-package)
+for details.
 :::
 
 :::tip[Best Practice]
