@@ -264,6 +264,9 @@ Some commands are marked as **desktop only**[^desktop-only] and are unavailable 
 | `app_set_split_profile_width`                       | `profileId`: string, `width`: number?     | `null`                                      | Store the width of the mixed view's phone side for a profile. Omit `width` or send `null` to reset it to the default. |
 | `app_get_scroll_cue_arrows_enabled`                 | -                                         | `boolean`                                   | Get whether the scroll cue arrows are shown.                                     |
 | `app_set_scroll_cue_arrows_enabled`                 | `enabled`: boolean                        | `null`                                      | Show or hide the scroll cue arrows.                                              |
+| `app_get_mini_mode_config`                          | -                                         | [`MiniModeConfig`](#minimodeconfig)         | Get the mini mode settings.                                                      |
+| `app_set_mini_mode_config`                          | `miniModeConfig`: [`MiniModeConfig`](#minimodeconfig) | `null`                          | Change the mini mode settings. If the desktop window is in mini mode, it is resized to the new layout right away. |
+| `app_set_mini_mode_enabled` [^desktop-only]         | `enabled`: boolean                        | -                                           | Switch the desktop window into or out of mini mode.                              |
 
 ### Audio
 
@@ -1056,6 +1059,30 @@ Returned by `app_get_cpl_mode`. Accepted by `app_set_cpl_mode`.
 "Original" | "Fast"
 ```
 
+### MiniModeConfig
+
+Returned by `app_get_mini_mode_config`. Accepted by `app_set_mini_mode_config`. Added in **vacs 3.2.0**.
+
+```json
+{
+  "layout": "IndicatorLeft",
+  "marqueeEnabled": true
+}
+```
+
+| Field            | Type                                  | Description                                                                                  |
+| ---------------- | ------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `layout`         | [`MiniModeLayout`](#minimodelayout)   | Arrangement of the mini mode window.                                                         |
+| `marqueeEnabled` | `boolean`                             | Whether call labels that do not fit scroll through their text. When `false`, they are cut off with an ellipsis. |
+
+The position of the mini mode window is never part of this type. vacs keeps it on the desktop and leaves it unchanged when `app_set_mini_mode_config` is called.
+
+#### MiniModeLayout
+
+```
+"IndicatorLeft" | "IndicatorRight" | "IndicatorOnly"
+```
+
 ### RemoteConfigWithStatus
 
 Returned by `remote_get_config`.
@@ -1105,6 +1132,8 @@ Emitted with the `store:sync` event, and the argument shape of `remote_broadcast
 | `store`    | `string` | Which store slice changed: `stations`, `call`, `callList`, `settings`, `radio` or `playback`.     |
 | `state`    | `any`    | The slice's new value. Shape depends on `store`.                                                 |
 | `sourceId` | `string` | Opaque instance ID of the broadcaster. Ignore events carrying your own ID to avoid echo loops.   |
+
+The `settings` slice carries the mini mode settings as `miniModeConfig`, a [`MiniModeConfig`](#minimodeconfig), since **vacs 3.2.0**. Whether the desktop window is in mini mode is not synced.
 
 In the `call` slice, a `null` field means "not carried by this sync": every instance derives that part from the signaling and WebRTC events itself. Live syncs send `null` for `incomingCalls`, and for `callDisplay` while a call is ringing or connected; `conferenceState` is always carried, since entering conference modify mode is a local action. Only the re-broadcast after `remote_request_store_sync` fills every field, so a newly connected client can bootstrap into a running call.
 
