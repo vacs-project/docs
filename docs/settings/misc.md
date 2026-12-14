@@ -45,6 +45,8 @@ When enabled, the vacs window remains above all other windows.
 
 When disabled, vacs behaves like a normal window.
 
+In [mini mode](/interface/overview#mini-mode), the mini window always stays on top, whatever this setting says. When you return to the full window, vacs follows the setting again. On Linux with Wayland, vacs cannot keep any window on top, see [Wayland](/known-issues-limitations/wayland).
+
 ### Full Screen
 Switches vacs into full-screen mode.
 

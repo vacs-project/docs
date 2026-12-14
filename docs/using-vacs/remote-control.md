@@ -72,7 +72,7 @@ Bookmark the URL on your secondary device for quick access in future sessions.
 ## Limitations
 
 - **Audio stays on the desktop** - The remote client controls the desktop application, but all audio input and output happens on the machine running vacs. You cannot use the remote device's microphone or speakers.
-- **Desktop-only actions** - A few operations are only available on the desktop client, such as quitting the application, toggling fullscreen/always-on-top, opening file dialogs, initiating the VATSIM login flow, and opening system shortcut settings. These will show an informational error if attempted from a remote client.
+- **Desktop-only actions** - A few operations are only available on the desktop client, such as quitting the application, toggling fullscreen/always-on-top, switching to [mini mode](/interface/overview#mini-mode), opening file dialogs, initiating the VATSIM login flow, and opening system shortcut settings. These will show an informational error if attempted from a remote client; clicking the status indicator in the browser simply does nothing. The mini mode settings can still be changed from the browser.
 - **No built-in authentication** - The remote control server does not require a password. Anyone on the same network who knows the address can connect. Only enable remote control on networks you trust.
 - **Single desktop instance** - Multiple browser clients can connect simultaneously, but they all control the same desktop application. Actions taken by one remote client are visible to all others.
 
