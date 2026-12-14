@@ -57,6 +57,22 @@ vacs will then automatically:
 - install the update,
 - restart and launch the updated application.
 
+:::note[Update fails with the RPM package]
+If you installed the `.rpm` package and the update asks for your password but then fails, your
+system does not know the key vacs signs its packages with. Fedora 45 and newer refuse such
+packages. Import the key once, then start the update again:
+
+```bash
+sudo rpm --import https://raw.githubusercontent.com/vacs-project/vacs/main/docs/rpm-signing-key.pem
+```
+
+If you want to check the key before importing it, its fingerprint is
+`D132 5E39 9B73 6B07 DFDE 8AB8 E6EB 1DC8 A5EA B2C5`.
+
+See [Update fails with the RPM package](../troubleshooting/updates.md#update-fails-with-the-rpm-package)
+for details.
+:::
+
 :::tip[Best Practice]
 It is always recommended to keep vacs up to date to ensure:
 

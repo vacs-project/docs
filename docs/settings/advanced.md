@@ -74,3 +74,9 @@ Controls how the **CPL** button behaves when coupling frequencies.
 
 - **Original**: Click **CPL** to enter Couple Mode, then click an individual frequency to couple it. Click **CPL** again to exit Couple Mode. Double-clicking **CPL** while outside Couple Mode couples all TX-enabled frequencies at once.
 - **Fast**: Click **FAST CPL** to immediately couple all TX-enabled frequencies at once, without entering Couple Mode. The button label changes from **CPL** to **FAST CPL** to reflect this behavior.
+
+## Scroll cue arrows
+
+### Show scroll cue arrows
+
+When checked (the default), a small tab with an arrow appears at each edge of the radio page, the direct access page and the client page where content is hidden. Uncheck it to hide the tabs. The mouse wheel still scrolls the pages as described in [Hidden content](../interface/overview.md#hidden-content).
