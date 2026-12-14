@@ -98,8 +98,10 @@ Defines various call related behaviour and preferences, such as:
 
 Allows you to configure more advanced application behavior:
 
+- Audio backend, couple mode and radio playback
+- Mini mode layout
+- Scroll cue arrows
 - Remote control (see [Remote Control](../using-vacs/remote-control.md))
-- Audio backend
 
 → See [Advanced Settings](./advanced.md)
 
