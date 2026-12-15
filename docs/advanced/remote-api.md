@@ -888,7 +888,8 @@ Returned by `keybinds_get_keybinds_config`.
   "acceptCall": "KeyA",
   "endCall": "KeyE",
   "toggleRadioPrio": null,
-  "sayAgain": "F9"
+  "sayAgain": "F9",
+  "toggleMiniMode": null
 }
 ```
 
@@ -898,13 +899,14 @@ Returned by `keybinds_get_keybinds_config`.
 | `endCall`         | [`InputBinding`](#inputbinding) &#124; `null` | Binding for ending the active call.                                           |
 | `toggleRadioPrio` | [`InputBinding`](#inputbinding) &#124; `null` | Binding for toggling radio priority.                                          |
 | `sayAgain`        | [`InputBinding`](#inputbinding) &#124; `null` | Binding for SAY AGAIN: replays the newest clip, or stops that replay. 2.8.0+. |
+| `toggleMiniMode`  | [`InputBinding`](#inputbinding) &#124; `null` | Binding for switching between the full window and mini mode. 3.2.0+. |
 
 #### Keybind
 
 The action a binding applies to. Used as the `keybind` argument for `keybinds_set_binding`, `keybinds_get_external_binding` and `keybinds_is_portal_shortcut_bound`:
 
 ```
-"PushToTalk" | "PushToMute" | "RadioPushToTalk" | "AcceptCall" | "EndCall" | "ToggleRadioPrio" | "SayAgain"
+"PushToTalk" | "PushToMute" | "RadioPushToTalk" | "AcceptCall" | "EndCall" | "ToggleRadioPrio" | "SayAgain" | "ToggleMiniMode"
 ```
 
 ### RadioConfig

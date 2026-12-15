@@ -90,6 +90,12 @@ Available from **vacs 2.8.0**.
 
 This action presses the [SAY AGAIN](../interface/playback.md#say-again) button: it replays the most recent recorded radio transmission, and pressing it again while that replay is running stops it. The key does nothing while the button is greyed out or inactive, for example without a radio integration, while **Enable radio playback** is off, or while the radio is disconnected.
 
+### Toggle mini mode
+
+Available from **vacs 3.2.0**.
+
+This action switches between the full window and [mini mode](../interface/overview.md#mini-mode), like clicking the call status indicator in either window. It works while another application is focused, which makes it the way back from mini mode without reaching for the mouse. It has no effect in a [remote control](../using-vacs/remote-control.md) browser, and does nothing while vacs is minimized or a dialog such as an error message or an update covers the window.
+
 ---
 
 ## Joystick and gamepad buttons
@@ -170,7 +176,7 @@ Wayland does not allow an application to observe the keyboard while it is not fo
 
 Keys you assign, change or clear in your desktop settings take effect straight away, without restarting vacs.
 
-The first time vacs runs, your desktop asks whether to let it register these shortcuts. A vacs update that adds an action, such as **SAY AGAIN** in 2.8.0, asks again on its first start, and the new action then appears unassigned in your desktop's shortcut list. If you dismiss that dialog, none of them are registered and vacs hotkeys stay inactive, even after you assign keys in your desktop settings. Restart vacs to get the request again.
+The first time vacs runs, your desktop asks whether to let it register these shortcuts. A vacs update that adds an action, such as **SAY AGAIN** in 2.8.0 or **Toggle mini mode** in 3.2.0, asks again on its first start, and the new action then appears unassigned in your desktop's shortcut list. If you dismiss that dialog, none of them are registered and vacs hotkeys stay inactive, even after you assign keys in your desktop settings. Restart vacs to get the request again.
 
 Some desktops do not offer the global shortcuts portal at all, for example GNOME before version 47 and older Plasma releases. vacs still starts there and says so on the Hotkeys and Transmit pages, but keyboard shortcuts stay unavailable: the actions cannot be bound to keys, while joystick buttons and voice activation work as usual.
 

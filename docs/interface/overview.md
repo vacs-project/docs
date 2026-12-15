@@ -298,6 +298,8 @@ vacs also returns to the full window by itself whenever something needs your att
 
 vacs always starts in the full window, even if you closed it in mini mode.
 
+You can also switch to and from mini mode with a [key binding](/settings/hotkeys#toggle-mini-mode).
+
 The zoom shortcuts (`Ctrl +`, `Ctrl -` and `Ctrl 0`, `Cmd` on macOS) do nothing in mini mode; the mini window is always shown at 100% zoom.
 
 ### Layouts
