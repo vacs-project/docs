@@ -15,7 +15,11 @@ Click the call status indicator in the top status bar to shrink vacs into a smal
 
 <img src="/img/interface/mini_mode_plain.png" alt="The mini window with the status indicator, a call in the first slot and a waiting call in the second" className="screenshot" style={{ width: "22rem" }} />
 
-On Linux with Wayland, the mini window does not stay on top, vacs cannot remember its position, and on KDE Plasma it keeps its title bar. See [Wayland](./known-issues-limitations/wayland.md).
+On Linux with Wayland, the mini window does not stay on top, vacs cannot remember its position, and on KDE Plasma it keeps its title bar. See [Wayland](./known-issues-limitations/wayland.md). On KDE Plasma, a KWin script fixes this, see below.
+
+### Always on top on KDE Plasma with Wayland
+
+With the new vacs window behavior KWin script, [Always on Top](./settings/misc.md#always-on-top) works on KDE Plasma with Wayland, and the mini window stays on top without a title bar. See [KDE Plasma](./known-issues-limitations/wayland.md#kde-plasma) for how to install it.
 
 ### Advanced Settings
 
@@ -24,6 +28,7 @@ The [Advanced Settings](./settings/advanced.md) are now grouped into **Audio & R
 ### Remote API changes
 
 - The new `app_get_mini_mode_config` and `app_set_mini_mode_config` commands read and change the mini mode settings, and the `settings` store sync carries them as `miniModeConfig`. Switching mini mode on or off with `app_set_mini_mode_enabled` is desktop only. See [Application](./advanced/remote-api.md#application) and [MiniModeConfig](./advanced/remote-api.md#minimodeconfig).
+- The new `app_get_always_on_top` command reads the Always on Top setting. On Wayland, `alwaysOnTop` in [Capabilities](./advanced/remote-api.md#capabilities) is now `true` on KDE Plasma with the vacs window behavior KWin script. See [Application](./advanced/remote-api.md#application).
 
 ---
 

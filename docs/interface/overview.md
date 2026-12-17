@@ -319,7 +319,7 @@ The mini window comes in three layouts, which you choose in the [Advanced Settin
 Mini mode is only available in the desktop window. In a [remote control](/using-vacs/remote-control) browser, clicking the status indicator does nothing, but you can change the mini mode settings there.
 
 :::warning[Wayland]
-On Linux with Wayland, vacs cannot keep the mini window on top of other windows, and it cannot remember or restore the position of the mini window. On KDE Plasma, the mini window also keeps its title bar. See [Wayland](/known-issues-limitations/wayland).
+On Linux with Wayland, vacs cannot keep the mini window on top of other windows, and it cannot remember or restore the position of the mini window. On KDE Plasma, the mini window also keeps its title bar, and the vacs window behavior KWin script fixes all three, see [KDE Plasma](/known-issues-limitations/wayland#kde-plasma).
 :::
 
 ---

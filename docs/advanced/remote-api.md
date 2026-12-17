@@ -246,6 +246,7 @@ Some commands are marked as **desktop only**[^desktop-only] and are unavailable 
 | `app_quit` [^desktop-only]                          | -                                         | -                                           | Quit the application.                                                            |
 | `app_update` [^desktop-only]                        | -                                         | -                                           | Apply a pending update.                                                          |
 | `app_platform_capabilities`                         | -                                         | [`Capabilities`](#capabilities)             | Get platform capability flags.                                                   |
+| `app_get_always_on_top`                             | -                                         | `boolean`                                   | Get whether the Always on Top setting is on.                                     |
 | `app_set_always_on_top` [^desktop-only]             | -                                         | -                                           | Set always-on-top window state.                                                  |
 | `app_set_fullscreen` [^desktop-only]                | -                                         | -                                           | Toggle fullscreen mode.                                                          |
 | `app_reset_window_size` [^desktop-only]             | -                                         | -                                           | Reset window to default size.                                                    |
@@ -585,7 +586,7 @@ Platform capability flags returned by `app_platform_capabilities` and included i
 
 | Field             | Type                    | Description                                                                        |
 | ----------------- | ----------------------- | ---------------------------------------------------------------------------------- |
-| `alwaysOnTop`     | `boolean`               | Whether the platform supports always-on-top window mode.                           |
+| `alwaysOnTop`     | `boolean`               | Always on top support. On Wayland, only with the KDE KWin script loaded.           |
 | `keybindListener` | `boolean`               | Whether the platform supports global keybind listening.                            |
 | `keybindEmitter`  | `boolean`               | Whether the platform supports emitting key events.                                 |
 | `joystick`        | `boolean`               | Whether joystick and gamepad button bindings are supported.                        |
