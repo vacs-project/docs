@@ -28,13 +28,11 @@ style={{
 
 The dialog is divided into four sections: **Audio & Radio** on the left, **Mini Mode** above **Interface** on the right, and **Remote Control** across the bottom.
 
-{/* TODO(screenshot): /img/settings/AdvancedConfigPage.png - Recapture: the Advanced dialog was reorganized in vacs 3.2.0 into Audio & Radio and Mini Mode / Interface columns with Remote Control across the bottom, and is now much wider. Set the width below to fit the new image. */}
-
 <img
 src="/img/settings/AdvancedConfigPage.png"
 alt="The Advanced settings dialog"
 style={{
-    width: "40%",
+    width: "60%",
     display: "block",
     margin: "1.5rem auto",
     borderRadius: "8px",

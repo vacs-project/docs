@@ -272,7 +272,7 @@ Available from **vacs 3.2.0**.
 
 Mini mode shrinks vacs into a small window that stays on top of your other windows, so you can give the screen to your radar client and still see and handle your calls. Click the call status indicator in the top status bar (6 in the image under [Top Status Bar](#top-status-bar)) to switch to it. The mini window has no title bar and shows the status indicator (1) next to two slots of the call queue (2 and 3).
 
-{/* TODO(screenshot): /img/interface/mini_mode.png - The mini window in the Indicator left layout, cropped to the window. State: an established call with ACC E1 EC in the first slot, an incoming call from another station blinking in the second slot. Callouts: 1 status indicator, 2 first slot with the current call, 3 second slot with the waiting call. */}
+<img src="/img/interface/mini_mode.png" alt="The mini window with the status indicator numbered 1, a call with ACC E1 EC in the first slot numbered 2 and a waiting call from ACC N1 EC in the second slot numbered 3" className="screenshot" style={{ width: "22rem" }} />
 
 - **The status indicator (1)** shows the same colors as in the full window.
 - **The first slot (2)** shows your current call, in the same colors as the call display. Click it to end the call, or to clear a rejected or failed call.
@@ -305,12 +305,12 @@ The zoom shortcuts (`Ctrl +`, `Ctrl -` and `Ctrl 0`, `Cmd` on macOS) do nothing 
 The mini window comes in three layouts, which you choose in the [Advanced Settings](/settings/advanced#mini-mode):
 
 - **Indicator left** (the default): the status indicator left of the two slots.
-- **Indicator right**: the status indicator right of the two slots.
+- **Indicator right**: the status indicator right of the two slots. The slots swap places as well, so your current call stays next to the status indicator.
 - **Indicator only**: just the status indicator, in a small square window, for when you only want to see whether a call is running.
 
-{/* TODO(screenshot): /img/interface/mini_mode_indicator_right.png - The mini window in the Indicator right layout, cropped to the window, same call state as mini_mode.png. No callouts. */}
+<img src="/img/interface/mini_mode_indicator_right.png" alt="The mini window in the Indicator right layout, with the current call next to the status indicator and the waiting call on the left" className="screenshot" style={{ width: "20.5rem" }} />
 
-{/* TODO(screenshot): /img/interface/mini_mode_indicator_only.png - The mini window in the Indicator only layout, cropped to the window, during an established call (green indicator). No callouts. */}
+<img src="/img/interface/mini_mode_indicator_only.png" alt="The mini window in the Indicator only layout, with a green status indicator during a call" className="screenshot" style={{ width: "3rem" }} />
 
 ### Limitations
 
