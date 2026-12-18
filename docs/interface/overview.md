@@ -18,7 +18,7 @@ The top bar displays:
 3. The active station (e.g., 'LOWW_APP')
 4. The running vacs version
 5. (If you are not using the latest version, that an update is available.)
-6. The call status indicator, see below
+6. The call status indicator, see below. Click it to switch to [mini mode](#mini-mode).
 7. (If a call fails, the reason, here REMOTE TARGET DID NOT ANSWER.)
 
 The small status indicator (6) in the top-left corner shows call state:
@@ -263,6 +263,66 @@ Click or tap a tab to scroll one row or column toward it. If a page has more col
 If you do not want the tabs, turn off **Show scroll cue arrows** in the [Advanced Settings](../settings/advanced.md#show-scroll-cue-arrows).
 
 <img src="/img/interface/hidden_content.png" alt="The radio page with a tab at its top edge and the direct access page with a tab at its right edge" className="screenshot" style={{ width: "80%" }} />
+
+---
+
+## Mini mode
+
+Available from **vacs 3.2.0**.
+
+Mini mode shrinks vacs into a small window that stays on top of your other windows, so you can give the screen to your radar client and still see and handle your calls. The mini window has no title bar and shows the status indicator (1) next to two slots of the call queue (2 and 3).
+
+:::tip[How to switch to mini mode]
+Click the small call status indicator in the top left of the top status bar (6 in the image under [Top Status Bar](#top-status-bar)). You can also bind a [key](/settings/hotkeys#toggle-mini-mode).
+:::
+
+<img src="/img/interface/mini_mode.png" alt="The mini window with the status indicator numbered 1, a call with ACC E1 EC in the first slot numbered 2 and a waiting call from ACC N1 EC in the second slot numbered 3" className="screenshot" style={{ width: "22rem" }} />
+
+- **The status indicator (1)** shows the same colors as in the full window.
+- **The first slot (2)** shows your current call, in the same colors as the call display. Click it to end the call, or to clear a rejected or failed call.
+- **The second slot (3)** shows the first call waiting in the call queue. Click it to accept the call. If you are in a call, [End active call on accept](/settings/call#end-active-call-on-accept) decides what happens, as in the full window.
+
+When you are not in a call, both slots show waiting calls. Further waiting calls are not shown in the mini window: you only hear them ring. A conference shows **CONF**, as on the call display. The mini window does not show the disconnected and muted speaker icons of the call display; the status indicator turns orange as usual.
+
+Labels that do not fit into a slot scroll through their text. You can have them cut off instead, see [Scroll long labels](/settings/advanced#scroll-long-labels).
+
+### Moving the mini window
+
+Press anywhere on the mini window and drag to move it. vacs remembers where you put it, and where you put the full window too, also when you close vacs while in mini mode. vacs always starts in the full window, even if you closed it in mini mode, and opens the mini window at its remembered place the next time you switch to it. If that place is no longer on any of your screens, for example because a monitor is unplugged, the mini window stays where the full window was.
+
+### Returning to the full window
+
+Click the status indicator to return to the full window. If you move the mouse more than a few pixels while you click, vacs moves the mini window instead. vacs restores the size, position and zoom you had before, as well as fullscreen or a maximized window, and the [Always on Top](/settings/misc#always-on-top) setting.
+
+vacs also returns to the full window by itself whenever something needs your attention:
+
+- an error message,
+- your connection being terminated,
+- choosing your position when you connect.
+
+You can also switch to and from mini mode with a [key binding](/settings/hotkeys#toggle-mini-mode).
+
+The zoom shortcuts (`Ctrl +`, `Ctrl -` and `Ctrl 0`, `Cmd` on macOS) do nothing in mini mode; the mini window is always shown at 100% zoom.
+
+### Layouts
+
+The mini window comes in three layouts, which you choose in the [Advanced Settings](/settings/advanced#mini-mode):
+
+- **Indicator left** (the default): the status indicator left of the two slots.
+- **Indicator right**: the status indicator right of the two slots. The slots swap places as well, so your current call stays next to the status indicator.
+- **Indicator only**: just the status indicator, in a small square window, for when you only want to see whether a call is running.
+
+<img src="/img/interface/mini_mode_indicator_right.png" alt="The mini window in the Indicator right layout, with the current call next to the status indicator and the waiting call on the left" className="screenshot" style={{ width: "20.5rem" }} />
+
+<img src="/img/interface/mini_mode_indicator_only.png" alt="The mini window in the Indicator only layout, with a green status indicator during a call" className="screenshot" style={{ width: "3rem" }} />
+
+### Limitations
+
+Mini mode is only available in the desktop window. In a [remote control](/using-vacs/remote-control) browser, clicking the status indicator does nothing, but you can change the mini mode settings there.
+
+:::warning[Wayland]
+On Linux with Wayland, vacs cannot keep the mini window on top of other windows, and it cannot remember or restore the position of the mini window. On KDE Plasma, the mini window also keeps its title bar, and the vacs window behavior KWin script fixes all three, see [KDE Plasma](/known-issues-limitations/wayland#kde-plasma).
+:::
 
 ---
 

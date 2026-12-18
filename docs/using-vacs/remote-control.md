@@ -32,13 +32,13 @@ Your remote device's microphone and speakers are not used for calls and no sound
 
 ## Enabling remote control
 
-Remote control is disabled by default. To enable it, head to the [Advanced Settings page](../settings/advanced.md) and enable the **Remote Control** option.
+Remote control is disabled by default. To enable it, head to the [Advanced Settings page](../settings/advanced.md) and turn on **Enable remote control**.
 
 That's it - vacs will start the remote control server on port **9600**, accepting connections from any device on the network by default.
 
 ### Changing the listen address or port
 
-You can change the listen address on the [Advanced Settings page](../settings/advanced.md) using the address input field. The format is `IP:PORT`, using `0.0.0.0:9600` as the default.
+You can change the listen address on the [Advanced Settings page](../settings/advanced.md) using the **Address** field. The format is `IP:PORT`, using `0.0.0.0:9600` as the default.
 
 - To **change the port**, replace the number after the colon. For example, `0.0.0.0:8080` will listen on port 8080 instead of 9600.
 - To **restrict access to only the local machine**, change the IP part to `127.0.0.1` (e.g. `127.0.0.1:9600`). This prevents other devices on the network from connecting.
@@ -72,7 +72,7 @@ Bookmark the URL on your secondary device for quick access in future sessions.
 ## Limitations
 
 - **Audio stays on the desktop** - The remote client controls the desktop application, but all audio input and output happens on the machine running vacs. You cannot use the remote device's microphone or speakers.
-- **Desktop-only actions** - A few operations are only available on the desktop client, such as quitting the application, toggling fullscreen/always-on-top, opening file dialogs, initiating the VATSIM login flow, and opening system shortcut settings. These will show an informational error if attempted from a remote client.
+- **Desktop-only actions** - A few operations are only available on the desktop client, such as quitting the application, toggling fullscreen/always-on-top, switching to [mini mode](/interface/overview#mini-mode), opening file dialogs, initiating the VATSIM login flow, and opening system shortcut settings. These will show an informational error if attempted from a remote client; clicking the status indicator in the browser simply does nothing. The mini mode settings can still be changed from the browser.
 - **No built-in authentication** - The remote control server does not require a password. Anyone on the same network who knows the address can connect. Only enable remote control on networks you trust.
 - **Single desktop instance** - Multiple browser clients can connect simultaneously, but they all control the same desktop application. Actions taken by one remote client are visible to all others.
 
