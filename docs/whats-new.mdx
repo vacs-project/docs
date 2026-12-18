@@ -30,6 +30,15 @@ The [Advanced Settings](./settings/advanced.md) are now grouped into **Audio & R
 - The new `app_get_mini_mode_config` and `app_set_mini_mode_config` commands read and change the mini mode settings, and the `settings` store sync carries them as `miniModeConfig`. Switching mini mode on or off with `app_set_mini_mode_enabled` is desktop only. See [Application](./advanced/remote-api.md#application) and [MiniModeConfig](./advanced/remote-api.md#minimodeconfig).
 - The new `app_get_always_on_top` command reads the Always on Top setting. On Wayland, `alwaysOnTop` in [Capabilities](./advanced/remote-api.md#capabilities) is now `true` on KDE Plasma with the vacs window behavior KWin script. See [Application](./advanced/remote-api.md#application).
 
+### Linux packages
+
+The `.deb` and `.rpm` packages no longer depend on Opus, PulseAudio and OpenSSL, which vacs never used. They now declare PipeWire and `ca-certificates`, which vacs needs, and recommend `xdg-desktop-portal`. See [Requirements](./getting-started/requirements.md#linux).
+
+### Bug fixes
+
+- **Key bindings stopped on X11** - On X11, key bindings stopped working while another application had grabbed the keyboard, for example while a menu was open. They now keep working.
+- **Login failed on slow connections** - Logging in could fail when VATSIM or the vacs server answered slowly. vacs now waits longer for a response, and reports a server it cannot connect to after 5 seconds.
+
 ---
 
 ## v3.1.0
