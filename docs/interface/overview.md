@@ -270,7 +270,11 @@ If you do not want the tabs, turn off **Show scroll cue arrows** in the [Advance
 
 Available from **vacs 3.2.0**.
 
-Mini mode shrinks vacs into a small window that stays on top of your other windows, so you can give the screen to your radar client and still see and handle your calls. Click the call status indicator in the top status bar (6 in the image under [Top Status Bar](#top-status-bar)) to switch to it. The mini window has no title bar and shows the status indicator (1) next to two slots of the call queue (2 and 3).
+Mini mode shrinks vacs into a small window that stays on top of your other windows, so you can give the screen to your radar client and still see and handle your calls. The mini window has no title bar and shows the status indicator (1) next to two slots of the call queue (2 and 3).
+
+:::tip[How to switch to mini mode]
+Click the small call status indicator in the top left of the top status bar (6 in the image under [Top Status Bar](#top-status-bar)). You can also bind a [key](/settings/hotkeys#toggle-mini-mode).
+:::
 
 <img src="/img/interface/mini_mode.png" alt="The mini window with the status indicator numbered 1, a call with ACC E1 EC in the first slot numbered 2 and a waiting call from ACC N1 EC in the second slot numbered 3" className="screenshot" style={{ width: "22rem" }} />
 
