@@ -288,7 +288,7 @@ Labels that do not fit into a slot scroll through their text. You can have them 
 
 ### Moving the mini window
 
-Press anywhere on the mini window and drag to move it. vacs remembers where you put it, also when you close vacs while in mini mode, and opens the mini window there the next time. If that place is no longer on any of your screens, for example because a monitor is unplugged, the mini window stays where the full window was.
+Press anywhere on the mini window and drag to move it. vacs remembers where you put it, and where you put the full window too, also when you close vacs while in mini mode. vacs always starts in the full window, even if you closed it in mini mode, and opens the mini window at its remembered place the next time you switch to it. If that place is no longer on any of your screens, for example because a monitor is unplugged, the mini window stays where the full window was.
 
 ### Returning to the full window
 
@@ -299,8 +299,6 @@ vacs also returns to the full window by itself whenever something needs your att
 - an error message,
 - your connection being terminated,
 - choosing your position when you connect.
-
-vacs always starts in the full window, even if you closed it in mini mode.
 
 You can also switch to and from mini mode with a [key binding](/settings/hotkeys#toggle-mini-mode).
 
