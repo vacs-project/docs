@@ -32,7 +32,7 @@ You can open the Radio page even while vacs has no connection to TrackAudio, or 
 
 | Message | Meaning |
 |---------|---------|
-| No TrackAudio radio connection. | vacs is not connected to TrackAudio, for example because TrackAudio is not running yet. A **Retry** link is shown below it. |
+| No TrackAudio radio connection. | vacs is not connected to TrackAudio, for example because TrackAudio is not running yet. Your radio PTT key does nothing until vacs is connected again. A **Retry** link is shown below it. |
 | TrackAudio radio connection failed. | The connection was lost, or several transmit attempts in a row got no response. This is the same state that turns the Radio button red, see [Troubleshooting](#the-radio-button-turned-red). A **Retry** link is shown below it. |
 | TrackAudio is not connected to VATSIM voice. | vacs is connected to TrackAudio, but TrackAudio has no voice connection, so it has no frequencies to show. This happens before you press **Connect** in TrackAudio, and can happen after you reconnect to the VATSIM network, because TrackAudio drops its voice connection when you disconnect. Press **Connect** in TrackAudio, and your frequencies appear here as soon as it is connected. |
 
@@ -238,6 +238,15 @@ style={{
     boxShadow: "0 4px 16px rgba(0,0,0,0.08)"
   }}
 />
+
+### TrackAudio is running, but vacs does not connect
+
+Check that only one TrackAudio window is open. vacs can only connect to the one you started first.
+If you close that one, the other keeps running, but vacs cannot connect to it and shows
+"No TrackAudio radio connection."
+
+Two TrackAudio windows also keep disconnecting each other from VATSIM voice, which turns your
+frequencies off every few seconds. Close all TrackAudio windows, then start it once.
 
 ### PTT no longer transmits, and only reconnecting TrackAudio helps
 

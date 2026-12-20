@@ -44,6 +44,9 @@ The `.deb` and `.rpm` packages no longer depend on Opus, PulseAudio and OpenSSL,
 
 - **Key bindings stopped on X11** - On X11, key bindings stopped working while another application had grabbed the keyboard, for example while a menu was open. They now keep working.
 - **Login failed on slow connections** - Logging in could fail when VATSIM or the vacs server answered slowly. vacs now waits longer for a response, and reports a server it cannot connect to after 5 seconds.
+- **False TrackAudio connection error** - "TrackAudio radio connection failed" could appear while your transmissions worked, when the same push-to-talk key was also set in TrackAudio. The key should still be set [in vacs only](./settings/transmit.md#setting-up-trackaudio).
+- **TrackAudio stuck transmitting** - When vacs lost its connection to TrackAudio while you were transmitting, TrackAudio kept transmitting. vacs now stops the transmission as soon as it reconnects.
+- **Delayed TrackAudio transmission** - Pressing your radio push-to-talk key while vacs was not connected to TrackAudio could start a transmission once vacs reconnected. vacs now ignores the key press in that case.
 
 ---
 
