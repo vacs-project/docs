@@ -68,7 +68,7 @@ When enabled, clicking a ringing call while you are in a call ends the call you 
 
 If you prefer to finish each call yourself, turn the setting off. A ringing call then cannot be accepted while you are in a call, and clicking it does nothing: end your current call with **END** first, then pick up. See [Receiving a call](../using-vacs/receiving-a-call.md#when-you-are-already-in-a-call).
 
-The setting applies wherever you click an incoming call: the flashing key of the caller, or its answer key in the call queue on the right. Even with the setting on, a few things keep you from picking up:
+The setting applies wherever you click an incoming call: the flashing key of the caller, its answer key in the call queue on the right, or its slot in the [mini mode](/interface/overview#mini-mode) window. Even with the setting on, a few things keep you from picking up:
 
 - **A call you placed is still ringing.** As long as the other controller has not answered, a ringing incoming call cannot be accepted. End your outgoing call with **END** first.
 - **A rejected or failed call is still shown in the call display.** Clear it first by clicking it, as without this setting.

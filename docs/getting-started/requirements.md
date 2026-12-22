@@ -23,7 +23,7 @@ Since vacs authenticates through [VATSIM Connect](https://vatsim.dev/services/co
 - All Linux packages, including the AppImage, are built on Ubuntu 24.04 and need a system C library (glibc) of version 2.39 or newer. Older releases such as Ubuntu 22.04 or Debian 12 cannot run vacs, whichever package you pick
 - Required system libraries are automatically installed by your package manager when you install vacs via the provided .deb or .rpm packages
 - If your distribution supports neither, an AppImage is also provided. It bundles the libraries vacs needs, so it runs on any distribution that meets the requirement above without installing anything, at the cost of a noticeably larger download. See [Installation](./installation.md#linux)
-- An ALSA-compatible audio backend is required. This is usually automatically satisfied if you're running PulseAudio or Pipewire, which most modern Linux desktops use by default. The suggested audio packages are also included as dependencies for our packages
+- An ALSA-compatible audio backend is required. This is usually automatically satisfied if you're running PulseAudio or Pipewire, which most modern Linux desktops use by default. Our packages recommend the PipeWire and PulseAudio compatibility packages, and `xdg-desktop-portal` for [Wayland](../known-issues-limitations/wayland.md) shortcuts, the file picker and error dialogs
 
 :::note[Wayland users]
 If you're running a Wayland-based desktop (common on recent GNOME and KDE setups), there are some known issues and limitations. See the [Wayland](../known-issues-limitations/wayland.md) section of the [Known Issues & Limitations](../known-issues-limitations/index.md) page for details.

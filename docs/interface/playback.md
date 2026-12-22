@@ -7,7 +7,7 @@ sidebar_position: 4
 The **Playback page** lets you review recent radio transmissions received while connected. It is opened by pressing the **PLAY BACK** button in the top function button row. Playback is only available when using the [TrackAudio](../settings/transmit.md#radio-integration) or [Audio for VATSIM](../settings/transmit.md#radio-integration) radio integration.
 
 :::note
-The Playback page must be enabled in the [Advanced Settings](../settings/advanced.md#playback) before use. Recording via TrackAudio is supported on Windows and Linux systems using PipeWire; recording via Audio for VATSIM is supported on Windows only. macOS is not supported for either integration.
+The Playback page must be enabled in the [Advanced Settings](../settings/advanced.md#enable-radio-playback) before use. Recording via TrackAudio is supported on Windows and Linux systems using PipeWire; recording via Audio for VATSIM is supported on Windows only. macOS is not supported for either integration.
 
 Currently only received (Rx) radio transmissions are recorded; Tx recording will be supported in a future release. Phone calls are never recorded.
 

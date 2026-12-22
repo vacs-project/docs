@@ -231,6 +231,7 @@ These are the paths your reverse proxy must forward. All are served on the main 
 | `/ws` | WebSocket connection of the vacs client, plus token and disconnect requests under `/ws/...`. |
 | `/auth/...` | Login with VATSIM, including the OAuth redirect. |
 | `/version/update` | Update check. |
+| `/version/latest` | Newest stable release with its installer downloads, for a landing page. Open to browsers on any origin. |
 | `/webrtc/ice-config` | STUN and TURN servers for calls. |
 | `/health` | Health check. Answers with a success status while the server is running. |
 | `/version` | Server version. |
