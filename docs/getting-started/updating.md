@@ -57,6 +57,9 @@ vacs will then automatically:
 - install the update,
 - restart and launch the updated application.
 
+If an update on Windows fails, or vacs does not open again afterwards, see
+[Troubleshooting](../troubleshooting/updates.md#failed-to-kill-vacs-on-windows).
+
 :::note[Update fails with the RPM package]
 If you installed the `.rpm` package and the update asks for your password but then fails, your
 system does not know the key vacs signs its packages with. Fedora 45 and newer refuse such
