@@ -6,7 +6,7 @@ title: Disclaimer & Terms of Use
 # Disclaimer & Terms of Use
 
 **Effective date:** March 15, 2026  
-**Last updated:** December 8, 2026
+**Last updated:** December 31, 2026
 
 ## 1. Nature of the Project
 
@@ -145,5 +145,5 @@ These terms are governed by **Austrian law**. The courts of **Austria** have jur
 For any questions about these terms:
 
 **Email:** [privacy@vacs.network](mailto:privacy@vacs.network)  
-**PGP:** [`EE04 BCFE 87C9 57F1 03D4 6E98 BC2C 78DA 902B 1B2C`](https://keys.openpgp.org/search?q=EE04BCFE87C957F103D46E98BC2C78DA902B1B2C)  
+**PGP:** [`3B9C 7CAB E63A 226E 0506 E461 1C8B 5660 290B 8457`](https://keys.openpgp.org/search?q=3B9C7CABE63A226E0506E4611C8B5660290B8457)  
 **GitHub:** [github.com/vacs-project/vacs](https://github.com/vacs-project/vacs)
