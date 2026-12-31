@@ -5,6 +5,18 @@ sidebar_label: What's New
 
 # What's New
 
+## v3.2.1
+
+A complete list of changes is available in the [v3.2.1 release notes](https://github.com/vacs-project/vacs/releases/tag/vacs-client-v3.2.1) on our [GitHub repository](https://github.com/vacs-project/vacs).
+
+- You now stay logged in when vacs updates, or closes unexpectedly, after you logged in. For the update to this version: if you logged in since you last started vacs, close and reopen it before updating, or log in again afterwards.
+- Cancelling your system's keyring unlock prompt while vacs starts no longer deletes your saved login. It is used again once you start vacs and unlock the keyring. See [Troubleshooting](./troubleshooting/login.md) if vacs does not ask you to unlock it again.
+- On Linux desktops such as Fedora 45 with GNOME, a keyring that was still locked when vacs started could make you log in again every time. vacs now asks you to unlock it. If you are already affected, log in once more and vacs stays logged in from then on.
+- Updates on Windows no longer fail right away with "Failed to kill vacs" when another program or Windows itself is briefly using the vacs program file. See [Troubleshooting](./troubleshooting/updates.md#failed-to-kill-vacs-on-windows) if you still see the message.
+- The corners of the mini window on Windows are now transparent.
+
+---
+
 ## v3.2.0
 
 A complete list of changes is available in the [v3.2.0 release notes](https://github.com/vacs-project/vacs/releases/tag/vacs-client-v3.2.0) on our [GitHub repository](https://github.com/vacs-project/vacs).
