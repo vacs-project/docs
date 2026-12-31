@@ -6,7 +6,7 @@ title: Privacy & Data Handling Policy
 # Privacy & Data Handling Policy
 
 **Effective date:** March 15, 2026  
-**Last updated:** December 8, 2026
+**Last updated:** December 31, 2026
 
 ## 1. Introduction and Scope
 
@@ -45,7 +45,7 @@ The data controller for processing activities described in this Policy is:
 on behalf of the vacs project [core maintainers](https://github.com/vacs-project/vacs#core-maintainers)
 
 Contact for privacy inquiries: [privacy@vacs.network](mailto:privacy@vacs.network)  
-PGP: [`EE04 BCFE 87C9 57F1 03D4 6E98 BC2C 78DA 902B 1B2C`](https://keys.openpgp.org/search?q=EE04BCFE87C957F103D46E98BC2C78DA902B1B2C)
+PGP: [`3B9C 7CAB E63A 226E 0506 E461 1C8B 5660 290B 8457`](https://keys.openpgp.org/search?q=3B9C7CABE63A226E0506E4611C8B5660290B8457)
 
 As a personal open-source project without a legal entity, the data controller is a natural person within the meaning of Article 4(7) GDPR. We are based in **Austria** and subject to the GDPR and the Austrian DSG.
 
@@ -393,7 +393,7 @@ In accordance with Article 5 GDPR, we adhere to the following principles in all 
 For any questions, concerns, or requests related to this Policy or our data handling practices:
 
 **Email:** [privacy@vacs.network](mailto:privacy@vacs.network)  
-**PGP:** [`EE04 BCFE 87C9 57F1 03D4 6E98 BC2C 78DA 902B 1B2C`](https://keys.openpgp.org/search?q=EE04BCFE87C957F103D46E98BC2C78DA902B1B2C)  
+**PGP:** [`3B9C 7CAB E63A 226E 0506 E461 1C8B 5660 290B 8457`](https://keys.openpgp.org/search?q=3B9C7CABE63A226E0506E4611C8B5660290B8457)  
 **GitHub:** [github.com/vacs-project/vacs](https://github.com/vacs-project/vacs)
 
 We will respond to all privacy-related inquiries within **one month** of receipt, as required by Article 12(3) GDPR. If the request is complex, we may extend the response period by a further two months, in which case we will inform you of the extension within the initial one-month period.
